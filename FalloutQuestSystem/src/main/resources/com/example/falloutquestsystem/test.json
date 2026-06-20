@@ -1,0 +1,12 @@
+{"stage":
+  {
+    "stagedata": [],
+    "stageDescription": "Wump",
+    "rules": [
+      {"trigger":
+        {"trigger": "ONINPUTRECEIVED", "data": "a"},
+         "actions": [{"action": "PRINT", "data": "Stage completed"}]
+      }
+    ]
+  }
+}

@@ -1,0 +1,104 @@
+        //Application.launch(HelloApplication.class, args);
+            //System.out.println(input);
+
+    private static boolean onInput(String input){
+        if (Objects.equals(input, "a")){
+            System.out.println("Input accepted");
+            System.out.println("Stage completed");
+            return true;
+        }
+        else{
+            System.out.println("Input invalid");
+            System.out.println("Stage not yet completed");
+            return false;
+        }
+    }
+
+    private static boolean onInput2(String input){
+        if (Objects.equals(input, "b")){
+            System.out.println("Input accepted");
+            return true;
+        }
+        else{
+            System.out.println("Input invalid");
+            return false;
+        }
+    }
+import static java.lang.Class.forName;
+        //stages.add(new Stage1());
+        //Okay, new quirk of Java, it has to be typecast to know which version of stagedescription to use.
+        //Saying "An object that extends stage" uses the null version instead of the specific class's version of stagedescription.
+        //Stage stg2 = new Stage2();
+        //System.out.println(stg2.stageDescription);
+        //stages.add(new Stage2());
+        //I don't know why I'm doing this
+        //Essentially this is just saying "Construct the quest out of pre-built stages"
+        //And the next step, apart from a list of {Stage1 -> Stage2} {Stage3}
+        //Is to finally start removing pre-built code from Stages and replace it with data driven design.
+        //String className = "com/example/falloutquestsystem/Stage1.java";
+        //Class<?> clazz = Class.forName(className);
+
+        // Create a new instance using the no-arg constructor
+        //Object instance = clazz.getDeclaredConstructor().newInstance();        //onInput(input);
+                                                                                 /*switch (currentStage) {
+                                                                                     case 0:
+                                                                                         System.out.println(currentStage + " stage 1");
+                                                                                         if (stage1(input)){
+          //Excess of test code in here.
+
+          //System.out.println(startText);                                                                                           currentStage = 1;
+                                                                                             stageDescription = stage2Description;
+                                                                                         }
+                                                                                         break;
+                                                                                     case 1:
+                                                                                         System.out.println(currentStage + " stage 2");
+                                                                                         if (stage2(input)){
+                                                                                             System.out.println("Quest completed");
+                                                                                             return true;
+                                                                                         }
+                                                                                         break;
+                                                                                     default:
+                                                                                         System.out.println("Input invalid");
+                                                                                 }*/
+    private boolean stage1(String input){
+        if (Objects.equals(input, "a")){
+            System.out.println("Input accepted");
+            System.out.println("Stage completed");
+            return true;
+        }
+        else{
+            System.out.println("Input invalid");
+            System.out.println("Stage not yet completed");
+            return false;
+        }
+    }
+
+    private static boolean stage2(String input){
+        if (Objects.equals(input, "b")){
+            System.out.println("Input accepted");
+            return true;
+        }
+        else{
+            System.out.println("Input invalid");
+            return false;
+        }
+    }
+
+        //Next step; Write Stage from StartQuest
+
+    //String startText, String endText,
+            /*if (nextCurrentStage instanceof Stage2) {
+                stageDescription = ((Stage2) nextCurrentStage).stage2Description;
+                System.out.println("This thing worked");
+
+            }*/
+        stages.addAll(Arrays.asList(stage));
+        if (stage == null){
+            System.out.println("Stages list is not created, so we are failing out safely");
+            return;
+        }stages,
+        Stage[] stages = {new Stage(), new Stage()};Stage[] stage,      {"trigger":
+                                                                          {"trigger": "ONINPUTRECEIVED", "data": "a"},
+                                                                          "actions": {"action": "PRINT", "data": "Stage completed"}
+                                                                        }],
+       // q.startQuest("Quest Initiated", "Quest Completed", stages);
